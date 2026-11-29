@@ -1,0 +1,170 @@
+[
+  {
+    "size": "390x844",
+    "card": "01-ganesh",
+    "note": "",
+    "screenshot": "tools/test/screenshots/390x844/01-ganesh.png",
+    "compare": "tools/test/screenshots/390x844/01-ganesh.compare.png",
+    "reference": "reference/extracted/c01_ganesh.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "02a-scroll-closed",
+    "note": "",
+    "screenshot": "tools/test/screenshots/390x844/02a-scroll-closed.png",
+    "compare": "tools/test/screenshots/390x844/02a-scroll-closed.compare.png",
+    "reference": "reference/extracted/c02_scroll_closed.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "02b-scroll-petals",
+    "note": "1.3 s after the tap",
+    "screenshot": "tools/test/screenshots/390x844/02b-scroll-petals.png",
+    "compare": "tools/test/screenshots/390x844/02b-scroll-petals.compare.png",
+    "reference": "reference/extracted/g_petals.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "02c-scroll-open",
+    "note": "",
+    "screenshot": "tools/test/screenshots/390x844/02c-scroll-open.png",
+    "compare": "tools/test/screenshots/390x844/02c-scroll-open.compare.png",
+    "reference": "reference/extracted/c02_scroll_open.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "02d-calendar-choices",
+    "note": "the website's own choices sheet",
+    "screenshot": "tools/test/screenshots/390x844/02d-calendar-choices.png",
+    "compare": "tools/test/screenshots/390x844/02d-calendar-choices.compare.png",
+    "reference": "reference/extracted/g_calendar.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "03-families",
+    "note": "",
+    "screenshot": "tools/test/screenshots/390x844/03-families.png",
+    "compare": "tools/test/screenshots/390x844/03-families.compare.png",
+    "reference": "reference/extracted/c04_families.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "04a-celebrations-row",
+    "note": "",
+    "screenshot": "tools/test/screenshots/390x844/04a-celebrations-row.png",
+    "compare": "tools/test/screenshots/390x844/04a-celebrations-row.compare.png",
+    "reference": "reference/extracted/g_haldi_swipe.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "04b-haldi-in-row",
+    "note": "card with its caption and colour theme",
+    "screenshot": "tools/test/screenshots/390x844/04b-haldi-in-row.png",
+    "compare": "tools/test/screenshots/390x844/04b-haldi-in-row.compare.png",
+    "reference": "reference/extracted/c05_haldi.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "04b-haldi-full-screen",
+    "note": "haldi artwork",
+    "screenshot": "tools/test/screenshots/390x844/04b-haldi-full-screen.png",
+    "compare": "tools/test/screenshots/390x844/04b-haldi-full-screen.compare.png",
+    "reference": "reference/extracted/c05_haldi.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "04c-sangeet-engagement-in-row",
+    "note": "card with its caption and colour theme",
+    "screenshot": "tools/test/screenshots/390x844/04c-sangeet-engagement-in-row.png",
+    "compare": "tools/test/screenshots/390x844/04c-sangeet-engagement-in-row.compare.png",
+    "reference": "reference/extracted/c05_sangeet.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "04c-sangeet-engagement-full-screen",
+    "note": "sangeet artwork",
+    "screenshot": "tools/test/screenshots/390x844/04c-sangeet-engagement-full-screen.png",
+    "compare": "tools/test/screenshots/390x844/04c-sangeet-engagement-full-screen.compare.png",
+    "reference": "reference/extracted/c05_sangeet.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "04d-shubh-vivah-in-row",
+    "note": "card with its caption and colour theme",
+    "screenshot": "tools/test/screenshots/390x844/04d-shubh-vivah-in-row.png",
+    "compare": "tools/test/screenshots/390x844/04d-shubh-vivah-in-row.compare.png",
+    "reference": "reference/extracted/c05_vivah.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "04d-shubh-vivah-full-screen",
+    "note": "vivah artwork",
+    "screenshot": "tools/test/screenshots/390x844/04d-shubh-vivah-full-screen.png",
+    "compare": "tools/test/screenshots/390x844/04d-shubh-vivah-full-screen.compare.png",
+    "reference": "reference/extracted/c05_vivah.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "04e-reception-in-row",
+    "note": "card with its caption and colour theme",
+    "screenshot": "tools/test/screenshots/390x844/04e-reception-in-row.png",
+    "compare": "tools/test/screenshots/390x844/04e-reception-in-row.compare.png",
+    "reference": "reference/extracted/c05_mehndi.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "04e-reception-full-screen",
+    "note": "mehndi artwork",
+    "screenshot": "tools/test/screenshots/390x844/04e-reception-full-screen.png",
+    "compare": "tools/test/screenshots/390x844/04e-reception-full-screen.compare.png",
+    "reference": "reference/extracted/c05_mehndi.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "04f-bidaai-in-row",
+    "note": "card with its caption and colour theme",
+    "screenshot": "tools/test/screenshots/390x844/04f-bidaai-in-row.png",
+    "compare": "tools/test/screenshots/390x844/04f-bidaai-in-row.compare.png",
+    "reference": "reference/extracted/c03_blessings.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "04f-bidaai-full-screen",
+    "note": "bidaai artwork",
+    "screenshot": "tools/test/screenshots/390x844/04f-bidaai-full-screen.png",
+    "compare": "tools/test/screenshots/390x844/04f-bidaai-full-screen.compare.png",
+    "reference": "reference/extracted/c03_blessings.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "05-rsvp",
+    "note": "",
+    "screenshot": "tools/test/screenshots/390x844/05-rsvp.png",
+    "compare": "tools/test/screenshots/390x844/05-rsvp.compare.png",
+    "reference": "reference/extracted/c09_rsvp.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "06-venue",
+    "note": "",
+    "screenshot": "tools/test/screenshots/390x844/06-venue.png",
+    "compare": "tools/test/screenshots/390x844/06-venue.compare.png",
+    "reference": "reference/extracted/c10_venue.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "07a-prewedding-row-fixture",
+    "note": "test-only photo fixture; the live page hides this row until photos are added",
+    "screenshot": "tools/test/screenshots/390x844/07a-prewedding-row-fixture.png",
+    "compare": "tools/test/screenshots/390x844/07a-prewedding-row-fixture.compare.png",
+    "reference": "reference/extracted/p1.jpeg"
+  },
+  {
+    "size": "390x844",
+    "card": "07b-prewedding-photo-full-size-fixture",
+    "note": "test-only photo fixture",
+    "screenshot": "tools/test/screenshots/390x844/07b-prewedding-photo-full-size-fixture.png",
+    "compare": "tools/test/screenshots/390x844/07b-prewedding-photo-full-size-fixture.compare.png",
+    "reference": "reference/extracted/p1.jpeg"
+  }
+]

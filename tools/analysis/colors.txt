@@ -1,0 +1,130 @@
+names olive (VIVEK)       #3a381f
+TANYA KAPOOR olive        #3a381f
+gold label WEDDING INV.   #a28457
+gold AND                  #a0865b
+gold FOR VIVEK & TANYA    #a28356
+gold 20TH (mehndi)        #a48250
+gold Ring Exchange        #a28254
+body text (Rambagh..)     #524735
+italic body (families)    #514632
+hint italic gold          #a28457
+tap dot gold              #a8834e
+shloka brown              #65432f
+om line brown             #66432f
+monogram olive            #3a391f
+scroll paper fill         #fefaee
+scroll paper fill (open)  #fefaee
+paper edge line           [(np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(252), np.int64(244), np.int64(231)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(250), np.int64(247), np.int64(228)), (np.int64(251), np.int64(246), np.int64(227)), (np.int64(250), np.int64(244), np.int64(228)), (np.int64(249), np.int64(245), np.int64(233)), (np.int64(254), np.int64(246), np.int64(233))]
+date pill fill            #f8f1e1
+date pill border          [(np.int64(254), np.int64(250), np.int64(238)), (np.int64(254), np.int64(250), np.int64(238)), (np.int64(254), np.int64(250), np.int64(238)), (np.int64(254), np.int64(250), np.int64(238)), (np.int64(254), np.int64(250), np.int64(238)), (np.int64(254), np.int64(250), np.int64(238)), (np.int64(254), np.int64(250), np.int64(238)), (np.int64(254), np.int64(250), np.int64(238)), (np.int64(254), np.int64(250), np.int64(238)), (np.int64(254), np.int64(250), np.int64(238)), (np.int64(254), np.int64(250), np.int64(238)), (np.int64(254), np.int64(250), np.int64(238))]
+send btn fill             #f2ead7
+send btn border           [(np.int64(253), np.int64(250), np.int64(243)), (np.int64(253), np.int64(250), np.int64(243)), (np.int64(253), np.int64(250), np.int64(243)), (np.int64(253), np.int64(250), np.int64(243)), (np.int64(253), np.int64(250), np.int64(243)), (np.int64(253), np.int64(250), np.int64(243)), (np.int64(253), np.int64(250), np.int64(243)), (np.int64(253), np.int64(250), np.int64(243)), (np.int64(253), np.int64(250), np.int64(243)), (np.int64(253), np.int64(250), np.int64(243)), (np.int64(253), np.int64(250), np.int64(243)), (np.int64(255), np.int64(249), np.int64(239))]
+input fill                #fdfaf3
+input border              [(np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229))]
+placeholder               #d6d2c8
+wish card fill            #fcf8ef
+wish card left bar        [(np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(251), np.int64(245), np.int64(229)), (np.int64(252), np.int64(245), np.int64(226)), (np.int64(255), np.int64(244), np.int64(222)), (np.int64(207), np.int64(191), np.int64(165)), (np.int64(212), np.int64(191), np.int64(160)), (np.int64(211), np.int64(190), np.int64(159)), (np.int64(209), np.int64(191), np.int64(167)), (np.int64(243), np.int64(230), np.int64(211))]
+wish text                 #514737
+wish author gold          #4e4433
+dropzone fill             #fdf9f0
+dropzone dash             #fbf5e5
+camera icon               #a38456
+maps btn fill             #f2ead7
+pin icon                  #a18455
+page bg (corner)          #e2d5b9
+rod profile x=560        
+    508 #fbf5e5
+    511 #fbf5e5
+    514 #fbf5e5
+    517 #fbf5e5
+    520 #fbf5e5
+    523 #fbf5e5
+    526 #fbf5e5
+    529 #fcf5e5
+    532 #faf4e6
+    535 #fbf4e4
+    538 #eedcc4
+    541 #6b4924
+    544 #7e5529
+    547 #8d622f
+    550 #a06f37
+    553 #af7d42
+    556 #ba8d4c
+    559 #c79c58
+    562 #d2aa65
+    565 #e0b872
+    568 #e7c176
+    571 #ddb66b
+    574 #d4a85f
+    577 #c99d54
+    580 #c19147
+    583 #b4833e
+    586 #a27637
+    589 #916832
+    592 #815b2a
+    595 #6f4c22
+cap profile x=172        
+    508 #fbf5e5
+    511 #fbf5e5
+    514 #fbf5e5
+    517 #fbf5e5
+    520 #fbf5e5
+    523 #fbf5e5
+    526 #fbf5e5
+    529 #604f3b
+    532 #442e16
+    535 #4b3116
+    538 #523719
+    541 #583b1b
+    544 #603f1c
+    547 #65451f
+    550 #6c4921
+    553 #714e24
+    556 #785223
+    559 #7f5628
+    562 #845a28
+    565 #8b602b
+    568 #845a28
+    571 #7f5628
+    574 #785424
+    577 #755023
+    580 #6f4c22
+    583 #6a4920
+    586 #65451f
+    589 #62421c
+    592 #5b3d1b
+    595 #553b1a
+cap horizontal y=550     
+    146 #f9f6e5
+    149 #fcf5e3
+    152 #f9f5e9
+    155 #856e4f
+    158 #694922
+    161 #6c4921
+    164 #6c4921
+    167 #6c4921
+    170 #6c4921
+    173 #6c4921
+    176 #6c4921
+    179 #6c4921
+    182 #6c4921
+    185 #6c4921
+    188 #6c4921
+    191 #6c4921
+    194 #6b4a1f
+    197 #6b4a21
+    200 #6d4720
+    203 #9a7139
+below rod shadow x=560   
+    586 #a27637
+    588 #966e33
+    590 #8d6430
+    592 #815b2a
+    594 #765125
+    596 #694721
+    598 #594022
+    600 #c0b099
+    602 #c3bba8
+    604 #ccc5b5
+    606 #d6cdbc
+    608 #dfd8c8

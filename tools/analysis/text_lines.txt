@@ -1,0 +1,97 @@
+== scroll_closed (1164x2070)
+   y 1034-1063 h= 29  x  568- 596 w=  28   | top 49.95%  mid 50.65%  h  2.49cqw  centre-x 50.00%  w  2.41cqw
+   y 1090-1134 h= 44  x  423- 743 w= 320   | top 52.66%  mid 53.72%  h  3.78cqw  centre-x 50.09%  w 27.49cqw
+== scroll_open (1164x2070)
+   y  600- 607 h=  7  x  219- 944 w= 725   | top 28.99%  mid 29.15%  h  0.60cqw  centre-x 49.96%  w 62.29cqw
+   y  619- 874 h=255  x  463- 708 w= 245   | top 29.90%  mid 36.06%  h 21.91cqw  centre-x 50.30%  w 21.05cqw
+   y  943- 968 h= 25  x  335- 823 w= 488   | top 45.56%  mid 46.16%  h  2.15cqw  centre-x 49.74%  w 41.92cqw
+   y 1025-1122 h= 97  x  426- 736 w= 310   | top 49.52%  mid 51.86%  h  8.33cqw  centre-x 49.91%  w 26.63cqw
+   y 1170-1191 h= 21  x  540- 616 w=  76   | top 56.52%  mid 57.03%  h  1.80cqw  centre-x 49.66%  w  6.53cqw
+   y 1228-1302 h= 74  x  400- 754 w= 354   | top 59.32%  mid 61.11%  h  6.36cqw  centre-x 49.57%  w 30.41cqw
+   y 1382-1459 h= 77  x  342- 822 w= 480   | top 66.76%  mid 68.62%  h  6.62cqw  centre-x 50.00%  w 41.24cqw
+   y 1474-1507 h= 33  x  362- 805 w= 443   | top 71.21%  mid 72.00%  h  2.84cqw  centre-x 50.13%  w 38.06cqw
+   y 1534-1578 h= 44  x  385- 780 w= 395   | top 74.11%  mid 75.17%  h  3.78cqw  centre-x 50.04%  w 33.93cqw
+== blessings (1164x2067)
+   y  829- 876 h= 47  x  421- 753 w= 332   | top 40.11%  mid 41.24%  h  4.04cqw  centre-x 50.43%  w 28.52cqw
+   y  948-1012 h= 64  x  144-1024 w= 880   | top 45.86%  mid 47.41%  h  5.50cqw  centre-x 50.17%  w 75.60cqw
+   y 1046-1067 h= 21  x  540- 616 w=  76   | top 50.60%  mid 51.11%  h  1.80cqw  centre-x 49.66%  w  6.53cqw
+   y 1103-1165 h= 62  x  219- 948 w= 729   | top 53.36%  mid 54.86%  h  5.33cqw  centre-x 50.13%  w 62.63cqw
+== families (1164x2070)
+   y  704- 747 h= 43  x  177- 988 w= 811   | top 34.01%  mid 35.05%  h  3.69cqw  centre-x 50.04%  w 69.67cqw
+   y  759- 806 h= 47  x  337- 828 w= 491   | top 36.67%  mid 37.80%  h  4.04cqw  centre-x 50.04%  w 42.18cqw
+   y  880- 969 h= 89  x  183- 972 w= 789   | top 42.51%  mid 44.66%  h  7.65cqw  centre-x 49.61%  w 67.78cqw
+   y 1018-1038 h= 20  x  528- 628 w= 100   | top 49.18%  mid 49.66%  h  1.72cqw  centre-x 49.66%  w  8.59cqw
+   y 1070-1175 h=105  x  190- 972 w= 782   | top 51.69%  mid 54.23%  h  9.02cqw  centre-x 49.91%  w 67.18cqw
+   y 1235-1338 h=103  x  382-1020 w= 638   | top 59.66%  mid 62.15%  h  8.85cqw  centre-x 60.22%  w 54.81cqw
+   y 1390-1400 h= 10  x  979- 996 w=  17   | top 67.15%  mid 67.39%  h  0.86cqw  centre-x 84.84%  w  1.46cqw
+== mehndi (1140x2028)
+   y  556- 632 h= 76  x  219- 477 w= 258   | top 27.42%  mid 29.29%  h  6.67cqw  centre-x 30.53%  w 22.63cqw
+   y  659- 689 h= 30  x  160- 533 w= 373   | top 32.50%  mid 33.23%  h  2.63cqw  centre-x 30.39%  w 32.72cqw
+   y  735- 781 h= 46  x   97- 605 w= 508   | top 36.24%  mid 37.38%  h  4.04cqw  centre-x 30.79%  w 44.56cqw
+   y  794- 840 h= 46  x  122- 575 w= 453   | top 39.15%  mid 40.29%  h  4.04cqw  centre-x 30.57%  w 39.74cqw
+   y  876- 999 h=123  x   63- 615 w= 552   | top 43.20%  mid 46.23%  h 10.79cqw  centre-x 29.74%  w 48.42cqw
+   y 1050-1082 h= 32  x  208- 489 w= 281   | top 51.78%  mid 52.56%  h  2.81cqw  centre-x 30.57%  w 24.65cqw
+   y 1126-1165 h= 39  x  256- 441 w= 185   | top 55.52%  mid 56.48%  h  3.42cqw  centre-x 30.57%  w 16.23cqw
+   y 1184-1227 h= 43  x  155- 542 w= 387   | top 58.38%  mid 59.44%  h  3.77cqw  centre-x 30.57%  w 33.95cqw
+== sangeet (1140x2028)
+   y  356- 432 h= 76  x  610- 868 w= 258   | top 17.55%  mid 19.43%  h  6.67cqw  centre-x 64.82%  w 22.63cqw
+   y  458- 581 h=123  x  420- 988 w= 568   | top 22.58%  mid 25.62%  h 10.79cqw  centre-x 61.75%  w 49.82cqw
+   y  593- 639 h= 46  x  522- 956 w= 434   | top 29.24%  mid 30.37%  h  4.04cqw  centre-x 64.82%  w 38.07cqw
+   y  687- 789 h=102  x  443-1034 w= 591   | top 33.88%  mid 36.39%  h  8.95cqw  centre-x 64.78%  w 51.84cqw
+   y  849- 892 h= 43  x  461-1017 w= 556   | top 41.86%  mid 42.92%  h  3.77cqw  centre-x 64.82%  w 48.77cqw
+   y  906- 949 h= 43  x  524- 954 w= 430   | top 44.67%  mid 45.73%  h  3.77cqw  centre-x 64.82%  w 37.72cqw
+   y  987-1022 h= 35  x  622- 856 w= 234   | top 48.67%  mid 49.53%  h  3.07cqw  centre-x 64.82%  w 20.53cqw
+   y 1040-1100 h= 60  x  420- 932 w= 512   | top 51.28%  mid 52.76%  h  5.26cqw  centre-x 59.30%  w 44.91cqw
+== haldi (1140x2028)
+   y  430- 506 h= 76  x  253- 448 w= 195   | top 21.20%  mid 23.08%  h  6.67cqw  centre-x 30.75%  w 17.11cqw
+   y  532- 562 h= 30  x  184- 509 w= 325   | top 26.23%  mid 26.97%  h  2.63cqw  centre-x 30.39%  w 28.51cqw
+   y  609- 655 h= 46  x   69- 626 w= 557   | top 30.03%  mid 31.16%  h  4.04cqw  centre-x 30.48%  w 48.86cqw
+   y  667- 713 h= 46  x  121- 572 w= 451   | top 32.89%  mid 34.02%  h  4.04cqw  centre-x 30.39%  w 39.56cqw
+   y  726- 760 h= 34  x  194- 504 w= 310   | top 35.80%  mid 36.64%  h  2.98cqw  centre-x 30.61%  w 27.19cqw
+   y  805- 928 h=123  x  147- 546 w= 399   | top 39.69%  mid 42.73%  h 10.79cqw  centre-x 30.39%  w 35.00cqw
+   y  981-1013 h= 32  x  208- 489 w= 281   | top 48.37%  mid 49.16%  h  2.81cqw  centre-x 30.57%  w 24.65cqw
+   y 1058-1097 h= 39  x  256- 441 w= 185   | top 52.17%  mid 53.13%  h  3.42cqw  centre-x 30.57%  w 16.23cqw
+   y 1115-1158 h= 43  x  155- 542 w= 387   | top 54.98%  mid 56.04%  h  3.77cqw  centre-x 30.57%  w 33.95cqw
+== vivah (1140x2028)
+   y  330- 495 h=165  x  399- 889 w= 490   | top 16.27%  mid 20.34%  h 14.47cqw  centre-x 56.49%  w 42.98cqw
+   y  535- 581 h= 46  x  449-1006 w= 557   | top 26.38%  mid 27.51%  h  4.04cqw  centre-x 63.82%  w 48.86cqw
+   y  593- 627 h= 34  x  431-1026 w= 595   | top 29.24%  mid 30.08%  h  2.98cqw  centre-x 63.90%  w 52.19cqw
+   y  652- 698 h= 46  x  536- 921 w= 385   | top 32.15%  mid 33.28%  h  4.04cqw  centre-x 63.90%  w 33.77cqw
+   y  710- 756 h= 46  x  527- 933 w= 406   | top 35.01%  mid 36.14%  h  4.04cqw  centre-x 64.04%  w 35.61cqw
+   y  779- 886 h=107  x  360-1091 w= 731   | top 38.41%  mid 41.05%  h  9.39cqw  centre-x 63.64%  w 64.12cqw
+   y  943- 986 h= 43  x  520- 936 w= 416   | top 46.50%  mid 47.56%  h  3.77cqw  centre-x 63.86%  w 36.49cqw
+   y 1000-1043 h= 43  x  513- 943 w= 430   | top 49.31%  mid 50.37%  h  3.77cqw  centre-x 63.86%  w 37.72cqw
+   y 1081-1116 h= 35  x  612- 845 w= 233   | top 53.30%  mid 54.17%  h  3.07cqw  centre-x 63.90%  w 20.44cqw
+   y 1134-1177 h= 43  x  535- 922 w= 387   | top 55.92%  mid 56.98%  h  3.77cqw  centre-x 63.90%  w 33.95cqw
+== wishes (1164x2070)
+   y  515- 541 h= 26  x  359- 800 w= 441   | top 24.88%  mid 25.51%  h  2.23cqw  centre-x 49.79%  w 37.89cqw
+   y  579- 641 h= 62  x  214- 948 w= 734   | top 27.97%  mid 29.47%  h  5.33cqw  centre-x 49.91%  w 63.06cqw
+   y  690- 792 h=102  x   97-1067 w= 970   | top 33.33%  mid 35.80%  h  8.76cqw  centre-x 50.00%  w 83.33cqw
+   y  816-1029 h=213  x   97-1067 w= 970   | top 39.42%  mid 44.57%  h 18.30cqw  centre-x 50.00%  w 83.33cqw
+   y 1053-1174 h=121  x  362- 802 w= 440   | top 50.87%  mid 53.79%  h 10.40cqw  centre-x 50.00%  w 37.80cqw
+   y 1196-1371 h=175  x   97-1029 w= 932   | top 57.78%  mid 62.00%  h 15.03cqw  centre-x 48.37%  w 80.07cqw
+   y 1391-1565 h=174  x   97- 940 w= 843   | top 67.20%  mid 71.40%  h 14.95cqw  centre-x 44.54%  w 72.42cqw
+== photos (1164x2067)
+   y  515- 541 h= 26  x  359- 800 w= 441   | top 24.92%  mid 25.54%  h  2.23cqw  centre-x 49.79%  w 37.89cqw
+   y  579- 641 h= 62  x  163- 998 w= 835   | top 28.01%  mid 29.51%  h  5.33cqw  centre-x 49.87%  w 71.74cqw
+   y  700- 747 h= 47  x  276- 893 w= 617   | top 33.87%  mid 35.00%  h  4.04cqw  centre-x 50.21%  w 53.01cqw
+   y  759- 806 h= 47  x  337- 825 w= 488   | top 36.72%  mid 37.86%  h  4.04cqw  centre-x 49.91%  w 41.92cqw
+   y  870-1147 h=277  x   97-1067 w= 970   | top 42.09%  mid 48.79%  h 23.80cqw  centre-x 50.00%  w 83.33cqw
+== rsvp (1164x2070)
+   y  765- 812 h= 47  x  324- 843 w= 519   | top 36.96%  mid 38.09%  h  4.04cqw  centre-x 50.13%  w 44.59cqw
+   y  824- 871 h= 47  x  359- 805 w= 446   | top 39.81%  mid 40.94%  h  4.04cqw  centre-x 50.00%  w 38.32cqw
+   y  904- 951 h= 47  x  340- 828 w= 488   | top 43.67%  mid 44.81%  h  4.04cqw  centre-x 50.17%  w 41.92cqw
+   y  963-1010 h= 47  x  351- 815 w= 464   | top 46.52%  mid 47.66%  h  4.04cqw  centre-x 50.09%  w 39.86cqw
+   y 1054-1198 h=144  x  420- 742 w= 322   | top 50.92%  mid 54.40%  h 12.37cqw  centre-x 49.91%  w 27.66cqw
+   y 1248-1292 h= 44  x  261- 904 w= 643   | top 60.29%  mid 61.35%  h  3.78cqw  centre-x 50.04%  w 55.24cqw
+   y 1307-1351 h= 44  x  257- 908 w= 651   | top 63.14%  mid 64.20%  h  3.78cqw  centre-x 50.04%  w 55.93cqw
+   y 1370-1410 h= 40  x  253- 913 w= 660   | top 66.18%  mid 67.15%  h  3.44cqw  centre-x 50.09%  w 56.70cqw
+== venue (1164x2070)
+   y  440- 498 h= 58  x  458- 940 w= 482   | top 21.26%  mid 22.66%  h  4.98cqw  centre-x 60.05%  w 41.41cqw
+   y  578- 668 h= 90  x  325- 837 w= 512   | top 27.92%  mid 30.10%  h  7.73cqw  centre-x 49.91%  w 43.99cqw
+   y  682- 756 h= 74  x  392- 772 w= 380   | top 32.95%  mid 34.73%  h  6.36cqw  centre-x 50.00%  w 32.65cqw
+   y  824- 868 h= 44  x  404- 759 w= 355   | top 39.81%  mid 40.87%  h  3.78cqw  centre-x 49.96%  w 30.50cqw
+   y  883- 927 h= 44  x  436- 725 w= 289   | top 42.66%  mid 43.72%  h  3.78cqw  centre-x 49.87%  w 24.83cqw
+   y  977-1012 h= 35  x  387- 776 w= 389   | top 47.20%  mid 48.04%  h  3.01cqw  centre-x 49.96%  w 33.42cqw
+   y 1036-1083 h= 47  x  413- 751 w= 338   | top 50.05%  mid 51.18%  h  4.04cqw  centre-x 50.00%  w 29.04cqw
+   y 1146-1240 h= 94  x  260- 905 w= 645   | top 55.36%  mid 57.63%  h  8.08cqw  centre-x 50.04%  w 55.41cqw

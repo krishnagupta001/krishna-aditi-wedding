@@ -189,7 +189,120 @@
     requestAnimationFrame(frame);
   }
 
-  /* ---------- 4. The scroll ---------- */
+  /* ---------- 4. Music: starts when the invite is opened; the corner button turns it off and on ---------- */
+  const music = (function setupMusic() {
+    const cfg = C.music || {};
+    const audio = $("[data-music]");
+    const button = $("[data-music-toggle]");
+    if (!cfg.src || !audio || typeof audio.play !== "function") {
+      return { available: false, start() {}, tryAutoplay: () => Promise.resolve(false) };
+    }
+    const volume = Math.min(1, Math.max(0, cfg.volume == null ? 0.7 : Number(cfg.volume) || 0));
+    const startAt = Math.max(0, Number(cfg.startAt) || 0);
+    audio.src = cfg.src + (startAt ? `#t=${startAt}` : "");
+    audio.loop = cfg.loop !== false;
+    // Browsers that ignore the #t= start time get it set once the song's length is known.
+    if (startAt) {
+      audio.addEventListener("loadedmetadata", () => {
+        if (audio.currentTime < startAt - 0.5 && startAt < audio.duration) audio.currentTime = startAt;
+      }, { once: true });
+    }
+    button.hidden = false;
+    let on = false;          // music should be playing
+    let turnedOff = false;   // the guest switched it off: the scroll must not restart it
+    let fade = 0;
+
+    function show(playing) {
+      button.classList.toggle("is-playing", playing);
+      button.setAttribute("aria-pressed", String(playing));
+      button.setAttribute("aria-label", playing ? "Turn the music off" : "Play the music");
+    }
+    // Phones may ignore volume changes (iPhones do); the music then simply starts at full volume.
+    function fadeTo(target, ms, then) {
+      clearInterval(fade);
+      const from = audio.volume;
+      const t0 = performance.now();
+      fade = setInterval(() => {
+        let k = Math.min(1, (performance.now() - t0) / ms);
+        try { audio.volume = from + (target - from) * k; } catch (err) { k = 1; }
+        if (k >= 1) { clearInterval(fade); if (then) then(); }
+      }, 40);
+    }
+    function play() {
+      on = true;
+      show(true);
+      try { audio.volume = 0; } catch (err) { /* read-only volume */ }
+      const started = audio.play();
+      const fadeIn = () => fadeTo(volume, 2000);
+      if (started && typeof started.then === "function") {
+        started.then(fadeIn).catch(() => { on = false; show(false); });
+      } else {
+        fadeIn();
+      }
+    }
+    function stop() {
+      on = false;
+      show(false);
+      fadeTo(0, 300, () => audio.pause());
+    }
+    button.addEventListener("click", () => {
+      if (on) { turnedOff = true; stop(); } else { turnedOff = false; play(); }
+    });
+    audio.addEventListener("error", () => {
+      on = false;
+      show(false);
+      button.hidden = true;
+      console.warn(`The music file could not be played: ${cfg.src}`);
+    });
+    // Quiet while the invite is in the background (another app or tab), back on return.
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) { clearInterval(fade); audio.pause(); }
+      else if (on) audio.play().catch(() => { on = false; show(false); });
+    });
+    // Sound without a tap: most browsers refuse it, a few allow it (for example a computer
+    // where the guest has played sound on this site before). Resolves true if it plays.
+    function tryAutoplay() {
+      let started;
+      try { started = audio.play(); } catch (err) { return Promise.resolve(false); }
+      if (!started || typeof started.then !== "function") return Promise.resolve(!audio.paused);
+      return started.then(() => {
+        on = true;
+        show(true);
+        return true;
+      }, () => false);
+    }
+    return { available: true, start() { if (!on && !turnedOff) play(); }, tryAutoplay };
+  })();
+
+  /* ---------- 5. Opening screen: one tap opens the invite and starts the music ---------- */
+  const html = document.documentElement;
+  const cover = $("[data-cover]");
+  const invite = $(".invite");
+  const useCover = Boolean(cover) && music.available;
+  let invitationOpen = !useCover;
+  const afterOpen = [];
+  const whenOpen = (fn) => { if (invitationOpen) fn(); else afterOpen.push(fn); };
+  function openInvitation(alreadyPlaying) {
+    if (invitationOpen) return;
+    invitationOpen = true;
+    if (!alreadyPlaying) music.start(); // inside the tap, which is what lets the phone play sound
+    html.classList.remove("is-covered");
+    invite.inert = false;
+    cover.classList.add("is-leaving");
+    setTimeout(() => { cover.hidden = true; }, reducedMotion ? 0 : 800);
+    afterOpen.splice(0).forEach((fn) => fn());
+  }
+  if (useCover) {
+    setText($("[data-cover-names]"), (C.scroll.names || []).join(" & "));
+    invite.inert = true;
+    $("[data-cover-open]").addEventListener("click", () => openInvitation(false));
+    music.tryAutoplay().then((playing) => { if (playing) openInvitation(true); });
+  } else {
+    html.classList.remove("is-covered");
+    if (cover) cover.remove();
+  }
+
+  /* ---------- 6. The scroll ---------- */
   const scrollCard = $(".card--scroll");
   const scroll = $("[data-scroll]");
   const opener = $("[data-scroll-open]");
@@ -197,6 +310,7 @@
   function openScroll() {
     if (scroll.classList.contains("is-open")) return;
     const viaKeyboard = document.activeElement === opener && opener.matches(":focus-visible");
+    music.start(); // first, while the tap still counts as the guest's permission to play sound
     scroll.classList.add("is-open");
     scrollCard.classList.add("is-open");
     $("[data-scroll-reveal]").removeAttribute("aria-hidden");
@@ -220,7 +334,7 @@
     history.back();
   }
 
-  /* ---------- 5. Add to calendar ---------- */
+  /* ---------- 7. Add to calendar ---------- */
   const sheet = $("[data-calendar-sheet]");
   (function setupCalendar() {
     const cal = C.calendar || {};
@@ -312,7 +426,7 @@
   sheet.addEventListener("click", (e) => { if (e.target === sheet) sheet.close(); });
   sheet.addEventListener("close", dropOverlayEntry);
 
-  /* ---------- 6. Celebrations ---------- */
+  /* ---------- 8. Celebrations ---------- */
   const events = (C.celebrations && C.celebrations.events) || [];
   const oneLine = (text) => String(text || "").replace(/\s*\n\s*/g, " ");
   function buildEventCard(ev) {
@@ -357,7 +471,7 @@
     }, card, buildCaption(ev)));
   });
 
-  /* ---------- 7. Pre-wedding photos (the row stays hidden until photos are listed) ---------- */
+  /* ---------- 9. Pre-wedding photos (the row stays hidden until photos are listed) ---------- */
   const shoot = C.prewedding || {};
   const photos = (shoot.photos || []).map((p) => (typeof p === "string" ? { src: p } : p)).filter((p) => p && p.src);
   const photoTrack = $("[data-photos]");
@@ -369,7 +483,7 @@
   });
   if (photos.length) $("[data-prewedding]").hidden = false;
 
-  /* ---------- 8. Sideways rows: dots, arrows, snapping ---------- */
+  /* ---------- 10. Sideways rows: dots, arrows, snapping ---------- */
   function setupCarousel(root) {
     const track = $(".carousel__track", root);
     const slides = Array.from(track.children);
@@ -415,7 +529,7 @@
   }
   $$("[data-carousel]").forEach(setupCarousel);
 
-  /* ---------- 9. Full-screen viewer (function cards and photos) ---------- */
+  /* ---------- 11. Full-screen viewer (function cards and photos) ---------- */
   const viewer = $("[data-viewer]");
   const viewerTrack = $("[data-viewer-track]");
   const vPrev = $("[data-viewer-prev]");
@@ -489,7 +603,7 @@
     if (sheet.open) sheet.close();
   });
 
-  /* ---------- 10. RSVP and venue ---------- */
+  /* ---------- 12. RSVP and venue ---------- */
   const contacts = $("[data-contacts]");
   (C.rsvp.contacts || []).forEach((c) => {
     const li = el("li", null, `${c.name}: `);
@@ -504,7 +618,7 @@
       encodeURIComponent(venue.mapsQuery || String(venue.name || "").replace(/\n/g, " "));
   $("[data-maps]").href = mapsUrl;
 
-  /* ---------- 11. Fit long names on one line ---------- */
+  /* ---------- 13. Fit long names on one line ---------- */
   function fit(node) {
     node.style.removeProperty("--fit");
     const available = node.clientWidth;
@@ -522,11 +636,12 @@
     resizeTimer = setTimeout(() => fitAll(), 150);
   });
 
-  /* ---------- 12. Animate cards as they scroll into view ---------- */
+  /* ---------- 14. Animate cards as they scroll into view ---------- */
   const ganeshText = $(".ganesh__text");
   const onVisible = (node) => {
     node.classList.add("in-view");
-    if (node.classList.contains("card--ganesh")) fontsReady.then(() => ganeshText.classList.add("is-playing"));
+    // The shloka starts once the invite is open (not behind the opening screen).
+    if (node.classList.contains("card--ganesh")) fontsReady.then(() => whenOpen(() => ganeshText.classList.add("is-playing")));
   };
   const watched = $$(".invite > .card, [data-carousel]");
   if ("IntersectionObserver" in window) {

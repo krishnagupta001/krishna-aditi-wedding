@@ -263,12 +263,12 @@ ul { list-style: none; }
 .scroll.is-open .scroll__paper { clip-path: inset(0 0 0 0); }
 .scroll.is-open .scroll__rod--bottom { transform: translateY(63.2cqw); }
 
-/* The couple's A & K emblem (assets/emblem.webp, 760 x 738) */
+/* The couple's K & A logo (assets/emblem.webp, 759 x 760) */
 .emblem {
   display: block;
-  width: 42cqw;
+  width: 41cqw;
   height: auto;
-  aspect-ratio: 760 / 738;
+  aspect-ratio: 759 / 760;
   margin: 2.2cqw auto 0;
   user-select: none;
   -webkit-user-drag: none;
@@ -622,6 +622,104 @@ ul { list-style: none; }
 .venue .pill-btn { margin-top: 5.09cqw; height: 8.1cqw; padding: 0 4.57cqw; font-size: 4.15cqw; }
 
 /* --------------------------------------------------------------------------
+   Opening screen (one tap opens the invite and starts the music)
+   -------------------------------------------------------------------------- */
+html.is-covered, html.is-covered body { overflow: hidden; }
+.cover {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: none;
+  place-items: center;
+  padding: max(20px, env(safe-area-inset-top)) 16px max(20px, env(safe-area-inset-bottom));
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 45%, rgba(254, 250, 238, .97), rgba(246, 237, 216, .97));
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  transition: opacity .8s ease, visibility .8s;
+}
+.js .cover { display: grid; }
+.cover.is-leaving { opacity: 0; visibility: hidden; pointer-events: none; }
+.cover__inner {
+  width: min(var(--card-w), 420px);
+  container-type: inline-size;
+  text-align: center;
+}
+.cover__emblem { display: block; width: 74cqw; height: auto; margin: 0 auto; }
+.cover__kicker {
+  margin-top: 5cqw;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .2em;
+  color: var(--gold);
+  font-size: 3.6cqw;
+  line-height: 1;
+}
+.cover__names {
+  margin-top: 2.6cqw;
+  font-family: var(--display);
+  color: var(--olive);
+  font-size: 8.4cqw;
+  line-height: 1.1;
+}
+.cover .cover__btn { margin-top: 7cqw; height: 12cqw; padding: 0 6.5cqw; font-size: 4.7cqw; }
+.cover .cover__btn svg { width: 4.6cqw; height: 4.6cqw; }
+.cover__hint {
+  margin-top: 3.4cqw;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--gold);
+  font-size: 3.7cqw;
+  line-height: 1.2;
+}
+.is-covered .music-btn { visibility: hidden; }
+.is-covered .ganesh__bg { animation-play-state: paused; }
+
+/* --------------------------------------------------------------------------
+   Music button (bottom corner, over the page)
+   -------------------------------------------------------------------------- */
+.music-btn {
+  position: fixed;
+  z-index: 40;
+  right: max(14px, env(safe-area-inset-right));
+  bottom: max(14px, env(safe-area-inset-bottom));
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1.5px solid #b08d57;
+  border-radius: 50%;
+  background: rgba(251, 245, 229, .94);
+  color: var(--gold-strong);
+  box-shadow: 0 6px 16px -6px rgba(70, 48, 18, .55);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+.music-btn svg {
+  grid-area: 1 / 1;
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.music-btn__on { display: none; }
+.music-btn.is-playing .music-btn__on { display: block; }
+.music-btn.is-playing .music-btn__off { display: none; }
+.music-btn::after {               /* soft ring while the music plays */
+  content: "";
+  position: absolute;
+  inset: -1.5px;
+  border-radius: 50%;
+  border: 1.5px solid #b08d57;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
    Petals, viewer, calendar sheet
    -------------------------------------------------------------------------- */
 .petals {
@@ -782,6 +880,11 @@ ul { list-style: none; }
 
   .js .slide { opacity: 0; transform: translateY(18px); transition: opacity .8s ease, transform 1s var(--ease-out); }
   .js .carousel.in-view .slide { opacity: 1; transform: none; }
+
+  .music-btn.is-playing::after { animation: music-ring 2.4s ease-out infinite; }
+  .cover__btn { animation: cover-glow 2.6s ease-in-out infinite; }
+  @keyframes cover-glow { 50% { box-shadow: 0 0 0 6px rgba(176, 141, 87, .16); } }
+  @keyframes music-ring { 0% { opacity: .7; transform: scale(1); } 100% { opacity: 0; transform: scale(1.55); } }
 }
 @media (prefers-reduced-motion: reduce) {
   .scroll__paper, .scroll__rod--bottom { transition-duration: .01s; }

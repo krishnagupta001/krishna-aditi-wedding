@@ -19,8 +19,20 @@ window.INVITE = {
     ],
   },
 
-  // Card 2: the scroll. Shows only the A & K emblem until a guest taps it.
-  // (The emblem is the picture assets/emblem.webp.)
+  // Background music: starts when the guest taps "Open the invitation" on the opening screen,
+  // and plays on a loop. The round button in the bottom corner turns it off and on.
+  // To change the song, put the new file in the assets folder and change the name here
+  // (capital letters must match). Leave src empty ("") for no music and no opening screen.
+  music: {
+    src: "assets/Navrai_Majhi.mp3",
+    // The file already starts 18 seconds into the song (the full song is in reference/user/),
+    // so it starts there on every phone. Use startAt only to skip further into this file.
+    startAt: 0,
+    volume: 0.7,    // 0 to 1 (iPhones ignore this and use the phone's volume)
+  },
+
+  // Card 2: the scroll. Shows only the K & A logo until a guest taps it.
+  // (The logo is the picture assets/emblem.webp.)
   scroll: {
     label: "Wedding Invitation",
     names: ["Krishna", "Aditi"],

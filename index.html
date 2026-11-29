@@ -6,8 +6,9 @@
 <title>Krishna &amp; Aditi · Wedding Invitation</title>
 <meta name="description" content="Krishna &amp; Aditi's wedding celebrations, 19–21 Feb 2027, at The Grandeur Banquet &amp; Resort, Etah. Tap to open the invite.">
 <meta name="theme-color" content="#e2d5b9">
-<!-- No tab icon: this stops browsers asking for a missing favicon.ico -->
-<link rel="icon" href="data:,">
+<!-- The K & A logo as the browser-tab and phone home-screen icon -->
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
 <!-- Keeps the invite out of search engines. -->
 <meta name="robots" content="noindex, nofollow">
 <!-- Link preview shown in WhatsApp and other apps. og:url and og:image must be full
@@ -25,11 +26,27 @@
 <link rel="preload" as="image" href="assets/art/ganesh.webp" fetchpriority="high">
 <link rel="stylesheet" href="css/art.css">
 <link rel="stylesheet" href="css/style.css">
-<script>document.documentElement.classList.add("js");</script>
+<script>document.documentElement.classList.add("js", "is-covered");</script>
 <script src="js/config.js" defer></script>
 <script src="js/app.js" defer></script>
 </head>
 <body>
+<!-- Opening screen. Phones only allow sound after a tap, so the guest opens the invite with
+     one tap and the music starts with it. Shown only when js/config.js has a song. -->
+<div class="cover" data-cover>
+  <div class="cover__inner">
+    <img class="cover__emblem" src="assets/emblem.webp" width="759" height="760" fetchpriority="high"
+         alt="K &amp; A wedding logo">
+    <p class="cover__kicker">Wedding Invitation</p>
+    <p class="cover__names" data-cover-names></p>
+    <button class="pill-btn cover__btn" type="button" data-cover-open>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5V5.2l10-2.2v12.3"/><circle cx="6.6" cy="17.6" r="2.4"/><circle cx="16.6" cy="15.4" r="2.4"/></svg>
+      Open the invitation
+    </button>
+    <p class="cover__hint">Best enjoyed with sound on</p>
+  </div>
+</div>
+
 <main class="invite">
 
   <!-- 1 · Shri Ganesh -->
@@ -42,16 +59,16 @@
     </div>
   </section>
 
-  <!-- 2 · The scroll: only the emblem shows until it is tapped -->
+  <!-- 2 · The scroll: only the logo shows until it is tapped -->
   <section class="card card--scroll" aria-label="Wedding invitation">
     <img class="art art--peony-tl grow-tl" src="assets/art/peony-tl.webp" alt="">
     <img class="art art--peony-br grow-br" src="assets/art/peony-br.webp" alt="">
     <div class="scroll" data-scroll>
       <div class="scroll__paper">
-        <!-- The couple's emblem. To change it, replace assets/emblem.webp
+        <!-- The couple's K & A logo. To change it, replace assets/emblem.webp
              (tools/prepare_emblem.py makes it from the original picture). -->
-        <img class="emblem" src="assets/emblem.webp" width="760" height="738"
-             alt="A &amp; K wedding emblem in a gold ring, with flowers, hanging lanterns and a mandap">
+        <img class="emblem" src="assets/emblem.webp" width="759" height="760"
+             alt="K &amp; A wedding logo in a gold ring, with flowers, hanging lanterns and a mandap">
         <div class="scroll__reveal" data-scroll-reveal aria-hidden="true">
           <p class="kicker scroll__label" data-text="scroll.label"></p>
           <h1 class="scroll__names">
@@ -154,6 +171,13 @@
 </main>
 
 <canvas class="petals" data-petals aria-hidden="true"></canvas>
+
+<!-- Background music (js/config.js → music): starts when the guest opens the invite -->
+<audio data-music preload="auto"></audio>
+<button class="music-btn" type="button" data-music-toggle aria-pressed="false" aria-label="Play the music" hidden>
+  <svg class="music-btn__on" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5V5.2l10-2.2v12.3"/><circle cx="6.6" cy="17.6" r="2.4"/><circle cx="16.6" cy="15.4" r="2.4"/></svg>
+  <svg class="music-btn__off" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5V5.2l10-2.2v12.3"/><circle cx="6.6" cy="17.6" r="2.4"/><circle cx="16.6" cy="15.4" r="2.4"/><path d="M3.5 3.5l17 17"/></svg>
+</button>
 
 <!-- Full-screen viewer for function cards and photos -->
 <dialog class="viewer" data-viewer aria-label="Full screen view">

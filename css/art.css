@@ -2,10 +2,6 @@
    Positions are percentages of the card, measured from the PDF. */
 .art--peony-tl { left: 0.00%; top: 0.00%; width: 54.30%; aspect-ratio: 632 / 336; }
 .art--peony-br { right: 0.00%; bottom: 0.00%; width: 58.76%; aspect-ratio: 684 / 734; }
-.art--bells-long { left: 70.10%; top: 0.00%; width: 6.62%; aspect-ratio: 77 / 807; }
-.art--bells-short { left: 82.30%; top: 0.00%; width: 6.36%; aspect-ratio: 74 / 511; }
-.art--lotus-pair { left: 8.25%; bottom: 0.00%; width: 59.71%; aspect-ratio: 695 / 291; }
-.art--lotus-small { left: 72.85%; bottom: 0.15%; width: 20.10%; aspect-ratio: 234 / 173; }
 .art--wildflower-tl { left: 0.00%; top: 0.00%; width: 33.93%; aspect-ratio: 395 / 784; }
 .art--peony-br2 { right: 0.00%; bottom: 0.00%; width: 58.76%; aspect-ratio: 684 / 806; }
 .art--peony-tr { right: 0.00%; top: 0.00%; width: 54.30%; aspect-ratio: 632 / 336; }

@@ -20,7 +20,7 @@
   --display: "Cinzel Decorative", "Cinzel", Georgia, serif;
   --numerals: "Cinzel", Georgia, serif;
   --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-  --deva: "Noto Sans Devanagari", "Kohinoor Devanagari", "Devanagari Sangam MN", sans-serif;
+  --deva: "Hind", "Kohinoor Devanagari", "Devanagari Sangam MN", sans-serif;
 
   --gutter: 12px;
   --gap: 16px;
@@ -128,9 +128,9 @@ ul { list-style: none; }
   font-family: var(--serif);
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: .2em;
+  letter-spacing: .13em;
   color: var(--gold);
-  font-size: 3.2cqw;
+  font-size: 3.32cqw;
   line-height: 1;
 }
 .joiner {
@@ -146,17 +146,17 @@ ul { list-style: none; }
 .italic {
   font-family: var(--serif);
   font-style: italic;
-  font-weight: 400;
+  font-weight: 500;
   color: var(--ink);
-  font-size: 3.6cqw;
-  line-height: 1.38;
+  font-size: 3.9cqw;
+  line-height: 1.32;
 }
 .body-text {
   font-family: var(--serif);
   font-weight: 500;
   color: var(--ink);
-  font-size: 3.75cqw;
-  line-height: 1.38;
+  font-size: 3.69cqw;
+  line-height: 1.374;
 }
 
 /* --------------------------------------------------------------------------
@@ -174,39 +174,41 @@ ul { list-style: none; }
   position: absolute;
   left: 4%;
   right: 4%;
-  top: 8.1%;
+  top: 9.2%;
   text-align: center;
   font-family: var(--deva);
   font-weight: 600;
   color: var(--shloka);
 }
-.ganesh__invocation { font-size: 4.5cqw; line-height: 1.3; }
-.ganesh__shloka { margin-top: 3.6cqw; font-size: 4.05cqw; line-height: 1.62; }
+.ganesh__invocation { font-size: 4.8cqw; line-height: 1.3; }
+.ganesh__shloka { margin-top: 5.3cqw; font-size: 4.05cqw; line-height: 1.38; }
 .ganesh__shloka .line { display: block; }
 .w { display: inline-block; }
 
 /* --------------------------------------------------------------------------
    2 · Scroll (rods drawn in CSS from colours sampled off the reference)
    -------------------------------------------------------------------------- */
+/* Scroll geometry (cqw of the card width): closed, the paper shows 46.6cqw (the emblem);
+   open, it shows 106.8cqw and the bottom rod moves down 60.2cqw. */
 .scroll {
   position: absolute;
   z-index: 2;
   left: 13.32%;
   width: 73.37%;
-  top: 25.65%;
-  height: 102.8cqw;
+  top: 22.5%;
+  height: 117.2cqw;
 }
 .scroll__paper {
   position: absolute;
   left: 5.5cqw;
   right: 5.5cqw;
   top: 5.84cqw;
-  height: 93.2cqw;
+  height: 109cqw;
   background:
     linear-gradient(to bottom, rgba(110, 80, 40, .28), rgba(110, 80, 40, 0) 1.9cqw),
     var(--scroll-paper);
   box-shadow: inset 1px 0 rgba(196, 164, 132, .45), inset -1px 0 rgba(196, 164, 132, .45);
-  clip-path: inset(0 0 calc(100% - 30.4cqw) 0);
+  clip-path: inset(0 0 calc(100% - 46.6cqw) 0);
   transition: clip-path 1.7s var(--unroll-ease, cubic-bezier(.55, .06, .25, 1));
 }
 .scroll__rod {
@@ -246,7 +248,7 @@ ul { list-style: none; }
 .scroll__rod i:last-child { right: 0; }
 .scroll__rod--top { top: 0; }
 .scroll__rod--bottom {
-  top: 34.19cqw;
+  top: 50.4cqw;
   transition: transform 1.7s var(--unroll-ease, cubic-bezier(.55, .06, .25, 1));
 }
 .scroll__rod--bottom::after {     /* shade where the paper rolls into the rod */
@@ -259,32 +261,24 @@ ul { list-style: none; }
   background: linear-gradient(to top, rgba(110, 80, 40, .2), rgba(110, 80, 40, 0));
 }
 .scroll.is-open .scroll__paper { clip-path: inset(0 0 0 0); }
-.scroll.is-open .scroll__rod--bottom { transform: translateY(62.03cqw); }
+.scroll.is-open .scroll__rod--bottom { transform: translateY(60.2cqw); }
 
-.monogram {
-  position: relative;
-  width: 21.4cqw;
-  height: 21.9cqw;
-  margin: 1.72cqw auto 0;
-  color: var(--olive);
-  font-family: var(--serif);
-  font-weight: 500;
+/* The couple's A & K emblem (assets/emblem.webp, 760 x 738) */
+.emblem {
+  display: block;
+  width: 42cqw;
+  height: auto;
+  aspect-ratio: 760 / 738;
+  margin: 2.2cqw auto 0;
+  user-select: none;
+  -webkit-user-drag: none;
 }
-.monogram__a, .monogram__b {
-  position: absolute;
-  line-height: 1;
-  font-size: 22cqw;
-}
-.monogram__a { left: -.6cqw; top: 2.1cqw; }
-.monogram__b { left: 6.1cqw; top: -.4cqw; font-style: italic; font-weight: 500; }
-.monogram__sprig { position: absolute; width: 4.2cqw; left: 17.1cqw; top: 2.3cqw; }
-.monogram__dot { position: absolute; width: 2.75cqw; left: 1.45cqw; top: 18.1cqw; }
 
 .scroll__reveal {
   position: absolute;
   left: 0;
   right: 0;
-  top: 27.6cqw;
+  top: 47.6cqw;
   text-align: center;
 }
 .scroll__reveal > * {
@@ -299,17 +293,17 @@ ul { list-style: none; }
 .scroll.is-open .scroll__reveal > :nth-child(4) { transition-delay: 1.3s; }
 .scroll.is-open .scroll__reveal > :nth-child(5) { transition-delay: 1.45s; }
 
-.scroll__label { font-size: 3.28cqw; letter-spacing: .19em; }
-.scroll__names { margin-top: 4.9cqw; font-weight: 400; }
-.scroll__name { display: block; --fs: 9.15cqw; line-height: 1; }
-.scroll__names .joiner { margin: 3.7cqw 0 3.3cqw; }
+.scroll__label { font-size: 3.28cqw; letter-spacing: .133em; }
+.scroll__names { margin-top: 5.6cqw; font-weight: 400; }
+.scroll__name { display: block; --fs: 8.66cqw; line-height: 1; }
+.scroll__names .joiner { margin: 2.32cqw 0 1.73cqw; }
 .date-pill {
   display: inline-flex;
   align-items: center;
-  gap: 2.4cqw;
-  margin-top: 6.1cqw;
+  gap: 1.37cqw;
+  margin-top: 5.4cqw;
   height: 6.62cqw;
-  padding: 0 3.2cqw 0 3cqw;
+  padding: 0 2.5cqw 0 2.4cqw;
   border: 1px solid #d7c39d;
   border-radius: 999px;
   background: #f8f1e1;
@@ -321,13 +315,14 @@ ul { list-style: none; }
   white-space: nowrap;
 }
 .date-pill svg {
-  width: 3.3cqw; height: 3.3cqw;
+  width: 3.6cqw; height: 3.6cqw;
   fill: none; stroke: var(--gold); stroke-width: 1.6; stroke-linecap: round;
 }
 .scroll__datehint {
-  margin-top: 1.45cqw;
+  margin-top: .77cqw;
   font-family: var(--serif);
   font-style: italic;
+  font-weight: 500;
   color: var(--gold);
   font-size: 2.75cqw;
   line-height: 1.2;
@@ -337,7 +332,7 @@ ul { list-style: none; }
   font-family: var(--serif);
   font-weight: 500;
   color: var(--olive);
-  font-size: calc(3.75cqw * var(--fit, 1));
+  font-size: calc(3.69cqw * var(--fit, 1));
   line-height: 1.2;
 }
 
@@ -346,7 +341,7 @@ ul { list-style: none; }
   z-index: 1;
   left: 0;
   right: 0;
-  top: 49.9%;
+  top: 57%;
   text-align: center;
   font-family: var(--serif);
   font-style: italic;
@@ -379,15 +374,14 @@ ul { list-style: none; }
 /* --------------------------------------------------------------------------
    3 · Families
    -------------------------------------------------------------------------- */
-.families { top: 33.6%; left: 5%; right: 5%; }
-.families .italic { font-size: 3.6cqw; line-height: 1.45; }
-.families .name-line { --fs: 7.35cqw; }
-.families .italic + .name-line { margin-top: 5.9cqw; }
-.families .joiner { margin: 3.6cqw 0 2.8cqw; }
-.families .italic:last-child { margin-top: 4.6cqw; }
+.families { top: 33.35%; left: 5%; right: 5%; }
+.families .name-line { --fs: 8.64cqw; }
+.families .italic + .name-line { margin-top: 5.05cqw; }
+.families .joiner { margin: 3.53cqw 0 3.02cqw; }
+.families .italic:last-child { margin-top: 3.28cqw; }
 
 /* --------------------------------------------------------------------------
-   5 · Celebrations and 6 · Pre-wedding shoot (sideways rows)
+   4 · Celebrations and the pre-wedding shoot (sideways rows)
    -------------------------------------------------------------------------- */
 .row {
   width: 100%;
@@ -485,42 +479,46 @@ ul { list-style: none; }
   text-align: center;
   color: var(--ink);
 }
-.event--mehndi .event__text { left: 4.6%; width: 51.8%; top: 26.6%; }
-.event--haldi .event__text { left: 4.4%; width: 52.4%; top: 20.4%; }
-.event--sangeet .event__text { left: 37.6%; width: 54.4%; top: 16.75%; }
-.event--vivah .event__text { left: 30.6%; width: 66.6%; top: 16.75%; }
+.event--mehndi .event__text { left: 4.6%; width: 51.8%; top: 26.83%; }
+.event--haldi .event__text { left: 4.4%; width: 52.4%; top: 20.68%; }
+.event--sangeet .event__text { left: 37.6%; width: 54.4%; top: 16.93%; }
+.event--vivah .event__text { left: 30.6%; width: 66.6%; top: 17.08%; }
+/* Bidaai: centred between the hanging bells (top right) and the lotuses (bottom) */
+.event--bidaai .event__text { left: 7%; width: 86%; top: 40.6%; }
 .event__day {
   font-family: var(--numerals);
   font-weight: 400;
   text-transform: uppercase;
   color: var(--gold);
-  font-size: 9.5cqw;
+  font-size: 9.1cqw;
   line-height: 1;
 }
 .event__date {
-  margin-top: 1.9cqw;
+  margin-top: .45cqw;
   font-family: var(--serif);
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: .2em;
+  letter-spacing: .15em;
   color: var(--gold);
-  font-size: 2.95cqw;
+  font-size: 2.85cqw;
   line-height: 1;
 }
 .event__blurb {
-  margin-top: 3.2cqw;
+  margin-top: 3.51cqw;
   font-style: italic;
-  font-size: 3.6cqw;
-  line-height: 1.43;
+  font-weight: 500;
+  font-size: 3.9cqw;
+  line-height: 1.32;
 }
 .event__name {
-  --fs: 11.4cqw;
-  margin-top: 2.2cqw;
+  --fs: 11.1cqw;
+  margin-top: 2.16cqw;
   line-height: 1.12;
+  letter-spacing: .02em;
 }
-.event__timings { margin-top: 3.4cqw; font-weight: 500; font-size: 3.75cqw; line-height: 1.36; }
+.event__timings { margin-top: 2.52cqw; font-weight: 500; font-size: 3.69cqw; line-height: 1.36; }
 .event__timings b { font-weight: 500; color: var(--gold); }
-.event__venue { margin-top: 2.6cqw; font-weight: 500; font-size: 3.75cqw; line-height: 1.38; }
+.event__venue { margin-top: 1.75cqw; font-weight: 500; font-size: 3.69cqw; line-height: 1.38; }
 .event__open {
   position: absolute;
   inset: 0;
@@ -586,39 +584,22 @@ ul { list-style: none; }
 .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
 /* --------------------------------------------------------------------------
-   7 · Wishes   8 · Album
+   5 · RSVP   6 · Venue
    -------------------------------------------------------------------------- */
-.wishes, .album { top: 24.55%; left: 8.3%; right: 8.3%; }
-.card__title { --fs: 6.95cqw; margin-top: 2.75cqw; }
-.wish-form { margin-top: 3.9cqw; display: flex; flex-direction: column; align-items: center; }
-.field {
-  display: block;
-  width: 100%;
-  height: 8.3cqw;
-  padding: 0 2.9cqw;
-  border: 1px solid #d8c5a2;
-  border-radius: 1.5cqw;
-  background: #fdfaf3;
-  color: var(--olive);
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 3.7cqw;
-  text-align: left;
-  outline: none;
-  transition: border-color .2s ease, box-shadow .2s ease;
-}
-.field::placeholder { color: #9d927e; opacity: 1; }
-.field:focus { border-color: #b8965f; box-shadow: 0 0 0 3px rgba(184, 150, 95, .18); }
-.field--area { height: 17.6cqw; margin-top: 2.1cqw; padding-top: 2.1cqw; resize: none; line-height: 1.35; }
-.field.is-invalid { border-color: #b4553f; }
+.rsvp { top: 36.47%; }
+.rsvp .italic + .italic { margin-top: 1.8cqw; }
+.rsvp__title { --fs: 11.2cqw; margin-top: 4.24cqw; line-height: 1.1; }
+.rsvp__list { margin-top: 2.11cqw; font-weight: 500; font-size: 3.7cqw; line-height: 1.39; color: var(--ink); }
+.rsvp__list a { color: inherit; text-decoration: none; }
+
 .pill-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 2.5cqw;
-  margin-top: 2.1cqw;
-  height: 9.8cqw;
-  padding: 0 5.4cqw;
+  margin-top: 2.02cqw;
+  height: 10.32cqw;
+  padding: 0 4.62cqw;
   border: 1.5px solid #b08d57;
   border-radius: 999px;
   background: #f2ead7;
@@ -633,105 +614,12 @@ ul { list-style: none; }
 }
 .pill-btn:active { transform: scale(.97); background: #ece1c8; }
 .pill-btn svg { width: 3.6cqw; height: 3.6cqw; fill: none; stroke: var(--gold); stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
-.form-note { min-height: 0; font-style: italic; font-size: 3.1cqw; color: var(--gold-strong); }
-.form-note:not(:empty) { margin-top: 1.4cqw; }
-.wish-list { margin-top: 1.9cqw; text-align: left; }
-.wish-list li {
-  padding: 2.4cqw 2.9cqw 2.2cqw;
-  border-left: .4cqw solid #d0bfa3;
-  border-radius: 0 1.1cqw 1.1cqw 0;
-  background: #fcf8ef;
-}
-.wish-list li + li { margin-top: 1.6cqw; }
-.wish-list q { display: block; font-style: italic; font-size: 3.3cqw; line-height: 1.38; color: var(--ink); quotes: "\201C" "\201D"; }
-.wish-list cite {
-  display: block;
-  margin-top: .9cqw;
-  font-style: normal;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: .16em;
-  font-size: 2.6cqw;
-  color: var(--gold);
-}
-
-.album .italic { margin-top: 3.4cqw; font-size: 3.75cqw; line-height: 1.38; }
-.dropzone {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin-top: 3.45cqw;
-  height: 22.8cqw;
-  border: 1.5px dashed #c4ab80;
-  border-radius: 2.4cqw;
-  background: #fdf9f0;
-  cursor: pointer;
-  transition: background .2s ease, border-color .2s ease;
-}
-.dropzone.is-over { background: #f6eedb; border-color: var(--gold-strong); }
-.dropzone:has(input:focus-visible) { outline: 2px solid var(--gold-strong); outline-offset: 3px; }
-.dropzone svg { width: 5cqw; height: 5cqw; fill: none; stroke: var(--gold); stroke-width: 1.5; }
-.dropzone__main { margin-top: 2.6cqw; font-weight: 500; font-size: 3.6cqw; color: var(--olive); line-height: 1.1; }
-.dropzone__sub { margin-top: 1cqw; font-style: italic; font-size: 2.8cqw; color: var(--ink); line-height: 1.1; }
-.uploads {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.8cqw;
-  margin-top: 2.4cqw;
-}
-.upload {
-  position: relative;
-  aspect-ratio: 1;
-  border-radius: 1.4cqw;
-  overflow: hidden;
-  background: #efe5cf;
-}
-.upload img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.upload__bar {
-  position: absolute;
-  left: 8%; right: 8%; bottom: 8%;
-  height: 1.2cqw;
-  border-radius: 1cqw;
-  background: rgba(255, 255, 255, .7);
-  overflow: hidden;
-}
-.upload__bar i { display: block; height: 100%; width: var(--p, 0%); background: #6c8a3e; transition: width .2s linear; }
-.upload__tick {
-  position: absolute;
-  top: 6%; right: 6%;
-  width: 4.4cqw; height: 4.4cqw;
-  display: grid; place-items: center;
-  border-radius: 50%;
-  background: #4f7a3a;
-  color: #fff;
-  font-size: 2.8cqw;
-  line-height: 1;
-  transform: scale(0);
-  transition: transform .35s cubic-bezier(.3, 1.6, .5, 1);
-}
-.upload.is-done .upload__bar { opacity: 0; transition: opacity .4s ease .2s; }
-.upload.is-done .upload__tick { transform: scale(1); }
-.upload.is-failed img { filter: grayscale(.8) opacity(.6); }
-.upload.is-failed .upload__bar i { background: #b4553f; }
-.uploads__status { margin-top: 1.8cqw; font-size: 3.2cqw; font-weight: 500; color: #4f6b35; line-height: 1.3; }
-.uploads__status.is-warn { color: #9a4a33; font-style: italic; font-weight: 400; }
-
-/* --------------------------------------------------------------------------
-   9 · RSVP   10 · Venue
-   -------------------------------------------------------------------------- */
-.rsvp { top: 36.4%; }
-.rsvp .italic { font-size: 3.75cqw; line-height: 1.38; }
-.rsvp .italic + .italic { margin-top: 2.8cqw; }
-.rsvp__title { --fs: 12.2cqw; margin-top: 3.3cqw; line-height: 1.1; }
-.rsvp__list { margin-top: 3.2cqw; font-weight: 500; font-size: 3.75cqw; line-height: 1.38; color: var(--ink); }
-.rsvp__list a { color: inherit; text-decoration: none; }
 
 .venue { top: 22.3%; }
-.venue__name { --fs: 9.1cqw; margin-top: 6.1cqw; line-height: 1.02; }
-.venue .body-text { margin-top: 5.6cqw; }
-.venue .italic { margin-top: 3.9cqw; font-size: 3.75cqw; }
-.venue .pill-btn { margin-top: 5.4cqw; height: 8.1cqw; padding: 0 5.3cqw; font-size: 4.15cqw; }
+.venue__name { --fs: 8.65cqw; margin-top: 6.1cqw; line-height: 1.035; }
+.venue .body-text { margin-top: 3.0cqw; }
+.venue .italic { margin-top: 3.22cqw; }
+.venue .pill-btn { margin-top: 5.09cqw; height: 8.1cqw; padding: 0 4.57cqw; font-size: 4.15cqw; }
 
 /* --------------------------------------------------------------------------
    Petals, viewer, calendar sheet

@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krishna &amp; Aditi · Wedding Invitation</title>
+<meta name="description" content="Krishna &amp; Aditi are getting married on 19–20 Feb 2027 at The Grandeur Banquet &amp; Resort, Etah. Tap to open the invite.">
+<meta name="theme-color" content="#e2d5b9">
+<!-- Keeps the invite out of search engines. -->
+<meta name="robots" content="noindex, nofollow">
+<!-- Link preview shown in WhatsApp and other apps. og:url and og:image must be full
+     addresses on the live site: if the site moves to another address, change both. -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kgupta2022.github.io/krishna-aditi-wedding/">
+<meta property="og:title" content="Krishna &amp; Aditi · Wedding Invitation">
+<meta property="og:description" content="19–20 Feb 2027 · The Grandeur Banquet &amp; Resort, Etah. Tap to open our wedding invite.">
+<meta property="og:image" content="https://kgupta2022.github.io/krishna-aditi-wedding/assets/og-image.jpg">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="900">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Cinzel&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+Devanagari:wght@600&display=swap">
+<link rel="preload" as="image" href="assets/art/ganesh.webp" fetchpriority="high">
+<link rel="stylesheet" href="css/art.css">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("js");</script>
+<script src="js/config.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body>
+<main class="invite">
+
+  <!-- 1 · Shri Ganesh -->
+  <section class="card card--ganesh" aria-label="Shri Ganesh">
+    <img class="ganesh__bg" src="assets/art/ganesh.webp" width="1164" height="2070" fetchpriority="high"
+         alt="Shri Ganesh seated on a pink lotus, with temple bells, marigold garlands, palace domes and peacocks">
+    <div class="ganesh__text" lang="sa">
+      <p class="ganesh__invocation" data-words="ganesh.invocation"></p>
+      <p class="ganesh__shloka" data-words="ganesh.shloka"></p>
+    </div>
+  </section>
+
+  <!-- 2 · The scroll: monogram only until tapped -->
+  <section class="card card--scroll" aria-label="Wedding invitation">
+    <img class="art art--peony-tl grow-tl" src="assets/art/peony-tl.webp" alt="">
+    <img class="art art--peony-br grow-br" src="assets/art/peony-br.webp" alt="">
+    <div class="scroll" data-scroll>
+      <div class="scroll__paper">
+        <div class="monogram" data-monogram></div>
+        <div class="scroll__reveal" data-scroll-reveal aria-hidden="true">
+          <p class="kicker scroll__label" data-text="scroll.label"></p>
+          <h1 class="scroll__names">
+            <span class="display scroll__name" data-text="scroll.names.0" data-fit></span>
+            <span class="joiner" data-text="scroll.joiner"></span>
+            <span class="display scroll__name" data-text="scroll.names.1" data-fit></span>
+          </h1>
+          <button class="date-pill" type="button" data-calendar tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>
+            <span data-text="scroll.date"></span>
+          </button>
+          <p class="scroll__datehint">Tap the date to add it to your calendar</p>
+          <p class="scroll__place" data-text="scroll.place" data-fit></p>
+        </div>
+      </div>
+      <div class="scroll__rod scroll__rod--top"><i></i><i></i></div>
+      <div class="scroll__rod scroll__rod--bottom"><i></i><i></i></div>
+    </div>
+    <p class="scroll__hint" aria-hidden="true"><span class="scroll__dot"></span>Tap the scroll to open</p>
+    <button class="scroll__opener" type="button" data-scroll-open aria-label="Tap the scroll to open the invitation"></button>
+  </section>
+
+  <!-- 3 · The families -->
+  <section class="card card--families" aria-label="The families">
+    <img class="art art--wildflower-tl grow-tl" src="assets/art/wildflower-tl.webp" alt="" loading="lazy">
+    <img class="art art--peony-br2 grow-br" src="assets/art/peony-br2.webp" alt="" loading="lazy">
+    <div class="card__body families">
+      <p class="italic fade" data-text="families.request"></p>
+      <p class="display name-line fade" data-text="families.first" data-fit></p>
+      <p class="joiner fade" data-text="families.joiner"></p>
+      <p class="display name-line fade" data-text="families.second" data-fit></p>
+      <p class="italic fade" data-text="families.secondParents"></p>
+    </div>
+  </section>
+
+  <!-- 4 · The celebrations: swipe sideways, tap to open -->
+  <section class="row" aria-labelledby="celebrations-title">
+    <header class="row__head">
+      <p class="row__kicker" data-text="celebrations.kicker"></p>
+      <h2 class="row__title" id="celebrations-title" data-text="celebrations.title"></h2>
+      <p class="row__hint" data-text="celebrations.hint"></p>
+    </header>
+    <div class="carousel carousel--events" data-carousel>
+      <div class="carousel__track" data-events></div>
+      <div class="carousel__nav">
+        <button class="carousel__arrow" type="button" data-prev aria-label="Previous function">‹</button>
+        <div class="carousel__dots" data-dots></div>
+        <button class="carousel__arrow" type="button" data-next aria-label="Next function">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pre-wedding shoot: hidden until photos are listed in js/config.js (prewedding.photos) -->
+  <section class="row" aria-labelledby="shoot-title" data-prewedding hidden>
+    <header class="row__head">
+      <p class="row__kicker" data-text="prewedding.kicker"></p>
+      <h2 class="row__title" id="shoot-title" data-text="prewedding.title"></h2>
+      <p class="row__hint" data-text="prewedding.hint"></p>
+    </header>
+    <div class="carousel carousel--photos" data-carousel>
+      <div class="carousel__track" data-photos></div>
+      <div class="carousel__nav">
+        <button class="carousel__arrow" type="button" data-prev aria-label="Previous photo">‹</button>
+        <div class="carousel__dots" data-dots></div>
+        <button class="carousel__arrow" type="button" data-next aria-label="Next photo">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · Send your wishes (opens WhatsApp) -->
+  <section class="card card--wishes" aria-labelledby="wishes-title">
+    <img class="art art--peony-tl grow-tl" src="assets/art/peony-tl.webp" alt="" loading="lazy">
+    <div class="card__body wishes">
+      <p class="kicker fade" data-text="wishes.heading"></p>
+      <h2 class="display card__title fade" id="wishes-title" data-fit>Send your wishes</h2>
+      <form class="wish-form fade" data-wish-form novalidate>
+        <label class="sr-only" for="wish-name">Your name</label>
+        <input class="field" id="wish-name" name="name" type="text" placeholder="Your name" autocomplete="name" maxlength="60" enterkeyhint="next">
+        <label class="sr-only" for="wish-text">Your message for the couple</label>
+        <textarea class="field field--area" id="wish-text" name="message" placeholder="Write a message for the couple" maxlength="500"></textarea>
+        <button class="pill-btn" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10.2 13.8M21 3l-6.8 18-4-7.2L3 9.8 21 3Z"/></svg>
+          Send wishes
+        </button>
+        <p class="form-note" data-wish-note role="status" aria-live="polite"></p>
+      </form>
+      <ul class="wish-list fade" data-wishes></ul>
+    </div>
+  </section>
+
+  <!-- 6 · Share your photos (wedding album) -->
+  <section class="card card--album" aria-labelledby="album-title">
+    <img class="art art--peony-tr grow-tr" src="assets/art/peony-tr.webp" alt="" loading="lazy">
+    <img class="art art--lotus-pair rise" src="assets/art/lotus-pair.webp" alt="" loading="lazy">
+    <img class="art art--lotus-small rise rise--late" src="assets/art/lotus-small.webp" alt="" loading="lazy">
+    <div class="card__body album">
+      <p class="kicker fade" data-text="photoAlbum.heading"></p>
+      <h2 class="display card__title fade" id="album-title" data-fit>Share your photos</h2>
+      <p class="italic fade">Clicked a lovely moment of the couple?<br>Add it to their wedding album</p>
+      <label class="dropzone fade" data-dropzone>
+        <input class="sr-only" type="file" accept="image/*" multiple data-photo-input>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.3l1.4-2h5.6l1.4 2h2.3A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5v-9Z"/><circle cx="12" cy="12.8" r="3.4"/></svg>
+        <span class="dropzone__main">Tap to add photos of the couple</span>
+        <span class="dropzone__sub">or drop them here</span>
+      </label>
+      <ul class="uploads" data-uploads></ul>
+      <p class="uploads__status" data-upload-status role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- 7 · RSVP -->
+  <section class="card card--rsvp" aria-labelledby="rsvp-title">
+    <img class="art art--peony-tr grow-tr" src="assets/art/peony-tr.webp" alt="" loading="lazy">
+    <img class="art art--peony-bl grow-bl" src="assets/art/peony-bl.webp" alt="" loading="lazy">
+    <div class="card__body rsvp">
+      <p class="italic fade" data-text="rsvp.message"></p>
+      <p class="italic fade" data-text="rsvp.message2"></p>
+      <h2 class="display rsvp__title fade" id="rsvp-title">RSVP</h2>
+      <ul class="rsvp__list fade" data-contacts></ul>
+    </div>
+  </section>
+
+  <!-- 8 · Venue + Google Maps -->
+  <section class="card card--venue" aria-labelledby="venue-title">
+    <img class="art art--wildflower-tr grow-tr" src="assets/art/wildflower-tr.webp" alt="" loading="lazy">
+    <img class="art art--brass-l rise" src="assets/art/brass-l.webp" alt="" loading="lazy">
+    <img class="art art--brass-r rise rise--late" src="assets/art/brass-r.webp" alt="" loading="lazy">
+    <div class="card__body venue">
+      <p class="kicker fade">The Venue</p>
+      <h2 class="display venue__name fade" id="venue-title" data-text="venue.name" data-fit></h2>
+      <p class="body-text fade" data-text="venue.address"></p>
+      <p class="italic fade" data-text="venue.note"></p>
+      <a class="pill-btn fade" data-maps target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+        Open in Google Maps
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<canvas class="petals" data-petals aria-hidden="true"></canvas>
+
+<!-- Full-screen viewer for function cards and photos -->
+<dialog class="viewer" data-viewer aria-label="Full screen view">
+  <div class="viewer__track" data-viewer-track></div>
+  <button class="viewer__btn viewer__close" type="button" data-viewer-close aria-label="Close">✕</button>
+  <button class="viewer__btn viewer__prev" type="button" data-viewer-prev aria-label="Previous">‹</button>
+  <button class="viewer__btn viewer__next" type="button" data-viewer-next aria-label="Next">›</button>
+</dialog>
+
+<!-- Add-to-calendar choices -->
+<dialog class="sheet" data-calendar-sheet aria-labelledby="sheet-title">
+  <form class="sheet__panel" method="dialog">
+    <p class="sheet__title" id="sheet-title">Save the date</p>
+    <p class="sheet__date" data-calendar-when></p>
+    <a class="sheet__btn" data-gcal target="_blank" rel="noopener">Add to Google Calendar</a>
+    <a class="sheet__btn" data-ics download="wedding.ics">Add to Apple / Outlook calendar</a>
+    <button class="sheet__cancel" value="cancel">Cancel</button>
+  </form>
+</dialog>
+</body>
+</html>
